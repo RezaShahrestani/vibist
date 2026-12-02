@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vibist Player Legal</title>
+<meta name="description" content="Privacy policy and terms of use for Vibist Player on Meta Quest.">
+<style>*,*::before,*::after{box-sizing:border-box} body{margin:0}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: one reading column, a sticky two-tab bar (Privacy / Terms), the app's projection-booth palette. */
+:root {
+  --bg: #f6f5f3; --panel: #ffffff; --fg: #1b1a19; --muted: #5d5954; --line: #e2ded8;
+  --accent: #a85d00; --accent-soft: #f6e7d2;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0e0e10; --panel: #17171a; --fg: #ecebe8; --muted: #a3a09a; --line: #2a2a2e;
+  --accent: #f0a33a; --accent-soft: #33240f; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0e0e10; --panel: #17171a; --fg: #ecebe8; --muted: #a3a09a; --line: #2a2a2e;
+  --accent: #f0a33a; --accent-soft: #33240f; color-scheme: dark }
+html { scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 72px); }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.6 var(--sans);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.wrap { max-width: 44rem; margin: 0 auto; padding-block: 2rem 4rem; }
+header.top { display: flex; flex-direction: column; gap: .25rem; margin-bottom: 1.25rem; }
+.brand { font-weight: 600; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 0; text-wrap: balance; font-weight: 700; }
+.lede { color: var(--muted); margin: 0; }
+nav.tabs { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+  display: flex; gap: .5rem; padding-block: .75rem; border-bottom: 1px solid var(--line); margin-bottom: 1.5rem; }
+nav.tabs a { text-decoration: none; color: var(--fg); font-weight: 600; padding: .55rem 1rem; border-radius: 999px;
+  border: 1px solid var(--line); min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; }
+nav.tabs a:hover { border-color: var(--accent); }
+nav.tabs a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+section.doc { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 1.5rem clamp(1rem, 4vw, 2rem); margin-bottom: 2rem; min-width: 0; }
+section.doc > h2:first-child { margin-top: 0; font-size: 1.5rem; }
+.meta { color: var(--muted); font-size: .9rem; margin: -.25rem 0 1rem; font-variant-numeric: tabular-nums; }
+.doc h2 { font-size: 1.15rem; margin: 1.75rem 0 .5rem; text-wrap: balance; }
+.doc p, .doc li { max-width: 65ch; }
+.doc ul { padding-left: 1.2rem; }
+.doc li { margin: .3rem 0; }
+.doc a { color: var(--accent); }
+.doc strong { font-weight: 600; }
+.todo { background: var(--accent-soft); color: var(--accent); border-radius: 4px; padding: 0 .3em; font-weight: 600; }
+footer { color: var(--muted); font-size: .85rem; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <span class="brand">Vibist Player · Meta Quest</span>
+    <h1>Privacy policy and terms of use</h1>
+    <p class="lede">The same text is in the app under Settings › Privacy &amp; terms.</p>
+  </header>
+  <nav class="tabs" aria-label="Documents"><a href="#privacy">Privacy policy</a><a href="#terms">Terms of use</a></nav>
+  <section class="doc" id="privacy">
+    <h2>Privacy policy</h2>
+    <p class="meta">Effective 29 November 2026. Version 1.1.</p>
+    <p><strong>Who we are.</strong> Vibist Player is made by MohammadReza Shahrestani, an independent developer in Denmark publishing as Vibist Studio ("we", "us").
+We are the data controller for the little personal data described in section 5. Contact: vibist.studio@outlook.com.</p>
+<h2>1. Short version</h2>
+<ul>
+<li>The app has no account, no advertising, no analytics and no crash-reporting service.</li>
+<li>Your videos, file names, library, viewing history and network passwords stay on your headset. The app never sends
+  them to us or anyone else.</li>
+<li>Purchases and the ownership check are handled by Meta, under Meta's own privacy policy.</li>
+<li>We only receive personal data if you write to us, or choose to send us a log file.</li>
+</ul>
+<h2>2. What the app keeps on your headset</h2>
+<p>Kept in the app's private folder on your headset, never uploaded by the app:
+- the list of videos the app found and their details (path, size, date, length, resolution, poster image);
+- where you stopped watching, your per-video choices (layout, audio and subtitle track), favourites, collections
+  and Watch Later;
+- your settings;
+- saved network servers (address, share, user name). Passwords are stored only in encrypted form, with a key that
+  never leaves your headset's secure key store;
+- videos you choose to download to the headset;
+- how much free viewing time you have used (a local counter), and whether this headset has a Pro purchase on record
+  for your Meta account, so Pro works offline;
+- diagnostic logs (section 4).</p>
+<p>The app turns off Android backup and device-to-device transfer, so this data is not copied to any cloud.</p>
+<h2>3. What the app connects to</h2>
+<ul>
+<li><strong>Your own devices.</strong> When you add a shared folder (SMB) or a media server (DLNA), or use "Discover devices", the
+  app connects to those devices: on your home network, or wherever you point it (for example through your VPN).
+  Discovery sends short local-network broadcasts that never leave your network. Video is read straight from your
+  device to your headset; we are never in between.</li>
+<li><strong>Meta.</strong> If the app is installed from the Meta Horizon Store, it uses Meta's platform software to check that
+  your copy is genuine and to sell and restore the Pro purchase. Meta processes your Meta account ID and purchase
+  records for this, under the <a rel="noopener" href="https://www.meta.com/legal/privacy-policy/">Meta Privacy Policy</a> and Meta's
+  terms. We never receive your payment details. Meta's software may collect its own technical data under Meta's
+  policies.</li>
+<li>Nothing else. The app makes no other internet connections: no ads, analytics, update checks or crash uploads.</li>
+</ul>
+<h2>4. Logs</h2>
+<p>The app writes diagnostic logs on the headset (technical events such as timings, codec, resolution and error
+codes). Before anything is written, passwords, links, file and folder names, server names and IP addresses are
+removed. Logs leave the headset only if you press <strong>Save logs</strong> and send the file to someone yourself. <strong>Delete
+saved logs</strong> in Settings › Diagnostics removes them.</p>
+<h2>5. Personal data we do receive</h2>
+<ul>
+<li><strong>Support e-mails</strong> you send us, and any log or screenshot you attach. We use them only to answer you and fix the
+  problem (legal basis: our legitimate interest in supporting the app, and performing our agreement with you, GDPR
+  art. 6(1)(b) and (f)). We keep them for up to 24 months after the conversation ends, then delete them, unless the
+  law requires us to keep them longer. Our e-mail provider stores them for us as our processor.</li>
+<li><strong>Store statistics from Meta.</strong> Meta gives developers sales, refund, rating, crash and usage reports for their
+  app, in aggregated form. We use them to understand sales and fix problems. We do not receive your name or
+  contact details from Meta, and we do not combine these reports with anything else.</li>
+</ul>
+<p>We do not sell or share personal data, and we do not use it for advertising or profiling.</p>
+<h2>6. Permissions the app asks for</h2>
+<ul>
+<li><strong>Videos</strong> (READ_MEDIA_VIDEO): to find and play videos stored on your headset or USB drive.</li>
+<li><strong>Network and Wi-Fi</strong> (INTERNET, network and Wi-Fi state, Wi-Fi multicast): to play from your shared folders and
+  media servers and to discover them.</li>
+<li><strong>Hand tracking</strong> (optional): to use your hands instead of controllers. Hand data is processed by the headset's
+  system; the app does not store or send it.</li>
+<li><strong>Passthrough</strong> (optional): to show your room behind the video. The camera image is composed by the headset's
+  system; the app never receives or records camera images.</li>
+<li><strong>All files access</strong>, requested only when you tap Allow in
+  Settings, to read subtitle files stored next to your videos.</li>
+</ul>
+<h2>7. Delete your data</h2>
+<ul>
+<li><strong>Everything on the headset:</strong> uninstall the app, or Android Settings › Apps › Vibist Player › Clear data. This
+  removes the library, history, settings, saved servers, downloads and logs. (It also resets the free-time counter;
+  a Pro purchase stays on your Meta account and can be restored.)</li>
+<li><strong>Parts of it, in the app:</strong> Settings › Library (clear watch history, delete downloads), Network (remove a
+  server), Settings › Diagnostics › Delete saved logs.</li>
+<li><strong>Support e-mails with us:</strong> write to vibist.studio@outlook.com and we delete them within 30 days.</li>
+<li><strong>Your Meta account and purchase data:</strong> managed by Meta in your Meta account settings.</li>
+</ul>
+<h2>8. Your rights</h2>
+<p>If you are in the EU/EEA or the UK you have the right to access, correct, delete, restrict or object to the use
+of your personal data, and to data portability. Write to vibist.studio@outlook.com; we answer within one month. You can also
+complain to a data protection authority. Ours is the Danish Data Protection Agency (Datatilsynet,
+<a rel="noopener" href="https://www.datatilsynet.dk">datatilsynet.dk</a>).</p>
+<h2>9. Children</h2>
+<p>The app is a general video player for teens and adults. It is not directed at children under 13, and we do not
+knowingly collect personal data from children. If you believe a child has sent us personal data, write to us and
+we will delete it.</p>
+<h2>10. Security</h2>
+<p>Passwords are encrypted with the headset's key store; SMB connections use signing and never SMB1; logs are
+redacted. No system is perfectly secure: protect your shared folders with a password, and never open file sharing
+(port 445) to the internet; use a VPN to reach home from elsewhere.</p>
+<h2>11. Data outside the EU</h2>
+<p>We do not transfer your data anywhere. Meta may process data in other countries under its own policy and legal
+transfer mechanisms. If our e-mail provider stores support e-mails outside the EU, it does so under the EU's
+standard contractual clauses or an adequacy decision.</p>
+<h2>12. Changes</h2>
+<p>If the app starts handling data differently, we update this policy and the date above before the change reaches
+you, and say so in the app's release notes. The current version is always at this address and in the app.</p>
+  </section>
+  <section class="doc" id="terms">
+    <h2>Terms of use</h2>
+    <p class="meta">Effective 29 November 2026. Version 1.1.</p>
+    <p>These terms are an agreement between you and MohammadReza Shahrestani, Denmark, publishing as Vibist Studio ("we"), the
+developer of Vibist Player ("the app"). By installing or using the app you accept them.</p>
+<h2>1. Licence</h2>
+<p>We give you a personal, non-exclusive, non-transferable licence to install and use the app on headsets linked to
+your Meta account, for your own non-commercial use. You may not resell, rent, reverse-engineer (except where the
+law allows it), or remove notices from the app. Open-source parts of the app are covered by their own licences
+(Settings › About › Licences), which these terms do not limit.</p>
+<h2>2. Your videos and your responsibility</h2>
+<p>The app is a player. It contains no films, streams no catalogue and gives access to no content of its own. You
+choose what to play, and you are responsible for having the right to play, copy and download it. The app does not
+remove or bypass copy protection (DRM) and must not be used to infringe anyone's rights. We do not see, host or
+control what you play.</p>
+<h2>3. Network use</h2>
+<p>You connect the app to your own computers, NAS and media servers. Keep them secure: use a password, never expose
+file sharing (port 445) to the internet, and use a VPN to reach home. 3D, 180° and 360° videos from outside your
+local network are offered as a download instead of a stream, following Meta's store rules; flat videos can be
+streamed from any source you control.</p>
+<h2>4. Free use and Pro</h2>
+<p>The app is free with limits: local videos 5 hours in any 7 days, network videos 15 minutes in any 24 hours. Pro is a
+one-time in-app purchase through the Meta Horizon Store that removes the limits, has no subscription and is tied to
+your Meta account. Price, payment, taxes and refunds are handled by Meta under its terms; your statutory consumer
+rights are not affected. After it has been verified online once, Pro also works offline. We may change the free
+limits in a future version, but we will not take away anything you paid for: Pro stays unlimited for local and
+network playback.</p>
+<h2>5. Health and safety</h2>
+<p>Read the headset maker's health and safety warnings before use. Take breaks, stop if you feel discomfort, dizziness
+or eye strain, keep your play area clear, and use passthrough or remove the headset when you need to see your
+surroundings. 3D, 180° and 360° video can cause discomfort for some people.</p>
+<h2>6. Updates and availability</h2>
+<p>We may update, change or stop the app. Updates fix problems and may add or remove features; we will not remove the
+core of what Pro unlocks. Formats and devices supported are listed in the store description; not every file plays.</p>
+<h2>7. Warranty and liability</h2>
+<p>The app is provided as it is. As far as the law allows, we give no warranty that it will play every file, work
+with every device or be free of errors. We are not liable for indirect or consequential loss, or for loss of data on
+your own devices; keep your own backups. Our total liability is limited to what you paid for the app. Nothing in
+these terms limits liability that cannot be limited by law (for example for death or personal injury caused by
+negligence, gross negligence or wilful misconduct) or your mandatory rights as a consumer.</p>
+<h2>8. Privacy</h2>
+<p>How the app handles data is described in the Privacy policy (in the app and at the same public address).</p>
+<h2>9. Ending</h2>
+<p>You can stop using the app at any time by uninstalling it. If you break these terms, your licence ends. Sections 2,
+7 and 10 continue after that.</p>
+<h2>10. Law and disputes</h2>
+<p>Danish law applies, without taking away the protection of the mandatory consumer law of the country you live in.
+Write to us first at vibist.studio@outlook.com and we will try to solve it. You can also use the courts of your country, or,
+in the EU, the consumer complaint bodies available to you.</p>
+<h2>11. Changes to these terms</h2>
+<p>We may update these terms; the version and date at the top change, and the current text is always in the app and
+at the public address. Changes do not apply to a purchase you made before them.</p>
+<h2>12. Trademarks</h2>
+<p>Meta, Meta Quest and Meta Horizon are trademarks of Meta Platforms, Inc. Vibist Player is not made or endorsed by
+Meta. Other names belong to their owners.</p>
+  </section>
+  <footer>Meta, Meta Quest and Meta Horizon are trademarks of Meta Platforms, Inc. Vibist Player is not made or endorsed by Meta.</footer>
+</div>
+
+</body>
+</html>
